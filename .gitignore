@@ -1,0 +1,16 @@
+# Source document and assignment brief (contain the original PII)
+*.pdf
+
+# Run-time audit artifacts (contain original PII); only the redacted
+# document itself is committed
+output/*
+!output/Red Herring Prospectus.redacted.txt
+
+# Reference notes, not part of the submission
+EXPLAINED.md
+REPORT.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
